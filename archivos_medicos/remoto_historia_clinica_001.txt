@@ -1,0 +1,16 @@
+
+        HISTORIA CLÍNICA - CONFIDENCIAL
+        ================================
+        Paciente: María González
+        ID: HC-001-2025
+        Fecha: 09/12/2025
+        
+        Diagnóstico: Hipertensión arterial leve
+        Tratamiento: Enalapril 10mg cada 12 horas
+        Próximo control: 15/01/2026
+        
+        Observaciones:
+        - Presión arterial: 140/90 mmHg
+        - Exámenes de laboratorio normales
+        - Paciente responde bien al tratamiento
+        

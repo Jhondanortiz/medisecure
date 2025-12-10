@@ -1,0 +1,14 @@
+{
+    "historia_clinica_001.txt": {
+        "hash": "a9c9c851969c00dfc9ad5e7162272c90466d5eee716f33de027325cdd777262e",
+        "algoritmo": "SHA-256",
+        "fecha": "2025-12-09T23:46:59.747353",
+        "entidad": "Dr_Garcia"
+    },
+    "remoto_historia_clinica_001.txt": {
+        "hash": "a9c9c851969c00dfc9ad5e7162272c90466d5eee716f33de027325cdd777262e",
+        "algoritmo": "SHA-256",
+        "fecha": "2025-12-09T23:46:59.863611",
+        "entidad": "Dr_Garcia"
+    }
+}
